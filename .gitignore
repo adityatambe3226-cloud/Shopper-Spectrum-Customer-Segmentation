@@ -1,15 +1,18 @@
 # Python cache
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+*.log
 
 # Virtual environments
 venv/
 env/
 .venv/
+ENV/
+conda-meta/
 
-# Jupyter temporary files
-*.log
+# Jupyter
+.ipynb_checkpoints/
+profile_default/
 
 # Operating system files
 .DS_Store
@@ -17,8 +20,12 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+tempCodeRunnerFile.py
 
-# Large generated files
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Large generated file
 /data/processed/product_similarity_matrix.csv
 
 # Duplicate notebook in project root
@@ -27,3 +34,11 @@ Thumbs.db
 # Dashboard backup files
 dashboard/app.old.py
 dashboard/app_backup.py
+
+# Build and test files
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
