@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter temporary files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Large generated files
+/data/processed/product_similarity_matrix.csv
+
+# Duplicate notebook in project root
+/Shopper_Spectrum_Analysis.ipynb
+
+# Dashboard backup files
+dashboard/app.old.py
+dashboard/app_backup.py
